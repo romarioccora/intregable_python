@@ -1,0 +1,9 @@
+fecha,banco,precio_apertura,precio_cierre,volumen,indice_mercado,opinion_inversionista,sentimiento
+"2024-01-01,BCP,120,125,35000,4100,""El banco muestra buenos resultados y crecimiento estable"",positivo"
+"2024-01-02,BCP,125,123,32000,4080,""Ligera caída en el precio pero sigue siendo una buena inversión"",neutral"
+"2024-01-06,Interbank,90,92,28000,4150,""El banco muestra señales positivas de crecimiento"",positivo"
+"2024-01-09,Interbank,95,94,29000,4160,""Ligera caída en el mercado"",negativo"
+"2024-01-13,BBVA Peru,71,75,30000,4230,""Los inversionistas ven crecimiento sólido"",positivo"
+"2024-01-17,Scotiabank Peru,57,56,20000,4250,""Resultados algo débiles este mes"",negativo"
+"2024-01-23,Banco Pichincha,61,65,26000,4340,""Los inversionistas confían en el banco"",positivo"
+"2024-02-06,MiBanco,42,41,17500,4430,""Resultados algo débiles"",negativo"
